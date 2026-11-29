@@ -142,7 +142,7 @@ function createLiveryTexture(config: BusConfig, maxAniso: number): THREE.CanvasT
   ctx.textBaseline = 'middle';
   ctx.lineWidth = 7;
   ctx.strokeStyle = 'rgba(10, 18, 28, 0.82)';
-  const label = (config.busName || 'SATRIA BANYUMAS').toUpperCase().slice(0, 20);
+  const label = (config.busName || 'ARVIND BANYUMAS').toUpperCase().slice(0, 20);
   ctx.strokeText(label, 276, 158);
   ctx.fillStyle = '#ffffff';
   ctx.fillText(label, 276, 158);
@@ -171,7 +171,7 @@ function createBannerTexture(busName: string, accentColor: string, maxAniso: num
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillStyle = '#fde047';
-  const label = (busName || 'SATRIA BANYUMAS').toUpperCase().slice(0, 18);
+  const label = (busName || 'ARVIND BANYUMAS').toUpperCase().slice(0, 18);
   ctx.fillText(label, 256, 50);
 
   const tex = new THREE.CanvasTexture(canvas);

@@ -122,18 +122,80 @@ export interface RoomSummary {
   players: number;
 }
 
-export const DEFAULT_BUS_CONFIG: BusConfig = {
-  busName: 'SATRIA BANYUMAS',
-  bodyColor: '#e63946',
-  accentColor: '#ffb703',
-  stripeColor: '#ffffff',
-  pattern: 'wave',
-  roofAccessory: 'horns6',
-  bumperStyle: 'chrome',
-  wheelStyle: 'gold',
-  underglowColor: '#00f5d4',
-  underglowEnabled: true,
-};
+export interface BusFleetPreset {
+  id: string;
+  tagline: string;
+  config: BusConfig;
+}
+
+export const BUS_FLEET_PRESETS: BusFleetPreset[] = [
+  {
+    id: 'arvind-banyumas',
+    tagline: 'VIP Telolet · Biru Emas',
+    config: {
+      busName: 'ARVIND BANYUMAS',
+      bodyColor: '#1d4ed8',
+      accentColor: '#fbbf24',
+      stripeColor: '#ffffff',
+      pattern: 'lightning',
+      roofAccessory: 'horns6',
+      bumperStyle: 'sport',
+      wheelStyle: 'gold',
+      underglowColor: '#38bdf8',
+      underglowEnabled: true,
+    },
+  },
+  {
+    id: 'satria-banyumas',
+    tagline: 'Klasik Merah · Ombak',
+    config: {
+      busName: 'SATRIA BANYUMAS',
+      bodyColor: '#e63946',
+      accentColor: '#ffb703',
+      stripeColor: '#ffffff',
+      pattern: 'wave',
+      roofAccessory: 'horns6',
+      bumperStyle: 'chrome',
+      wheelStyle: 'gold',
+      underglowColor: '#00f5d4',
+      underglowEnabled: true,
+    },
+  },
+  {
+    id: 'baturraden-trans',
+    tagline: 'Wisata Gunung · Bagasi',
+    config: {
+      busName: 'BATURRADEN TRANS',
+      bodyColor: '#059669',
+      accentColor: '#a3e635',
+      stripeColor: '#ffffff',
+      pattern: 'classic',
+      roofAccessory: 'luggage',
+      bumperStyle: 'offroad',
+      wheelStyle: 'chrome',
+      underglowColor: '#4ade80',
+      underglowEnabled: true,
+    },
+  },
+  {
+    id: 'cilacap-bahari',
+    tagline: 'Strobo Pelangi · Balap',
+    config: {
+      busName: 'CILACAP BAHARI',
+      bodyColor: '#ea580c',
+      accentColor: '#facc15',
+      stripeColor: '#1e293b',
+      pattern: 'racing',
+      roofAccessory: 'stroboBar',
+      bumperStyle: 'sport',
+      wheelStyle: 'racing',
+      underglowColor: '#fb923c',
+      underglowEnabled: true,
+    },
+  },
+];
+
+export const DEFAULT_BUS_CONFIG: BusConfig = { ...BUS_FLEET_PRESETS[0].config };
 
 export const BUS_PRESET_PALETTES: Array<{
   id: string;
