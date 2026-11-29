@@ -1,0 +1,6 @@
+{
+  "name": "Telolet Jateng: Konvoi Banyumas",
+  "description": "Game browser 3D Mini Bus Telolet Jawa Tengah dengan peta interaktif, jalan-jalan karakter lucu, kustomisasi bus lengkap, multiplayer konvoi WebSocket, dan chat suara.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
